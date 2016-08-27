@@ -34,8 +34,8 @@
 * modular and skinnable
 * support for 80% of common design metaphors
 * Grid system
-/t* 12 columns
-* cover 9 columns - .col-xx-9
+    * 12 columns
+    * cover 9 columns - .col-xx-9
 * skip first 2 and use 8 columns - .col-xx-8 .col-xx-offset-2
 * use first 6, skip 2 and use 3 - .col-xx-6 .col-xx-offset-2 .col-xx-3
 * xx = lg for large 1200px
