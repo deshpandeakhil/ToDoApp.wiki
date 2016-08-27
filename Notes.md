@@ -34,14 +34,14 @@
 * modular and skinnable
 * support for 80% of common design metaphors
 * Grid system
-* * 12 columns
-* * cover 9 columns - .col-xx-9
-* * skip first 2 and use 8 columns - .col-xx-8 .col-xx-offset-2
-* * use first 6, skip 2 and use 3 - .col-xx-6 .col-xx-offset-2 .col-xx-3
-* * xx = lg for large 1200px
-* * xx = md for medium 992 px
-* * xx = sm for small 768 px
-* * xx = xs for x-small anything <768px
+/t* 12 columns
+* cover 9 columns - .col-xx-9
+* skip first 2 and use 8 columns - .col-xx-8 .col-xx-offset-2
+* use first 6, skip 2 and use 3 - .col-xx-6 .col-xx-offset-2 .col-xx-3
+* xx = lg for large 1200px
+* xx = md for medium 992 px
+* xx = sm for small 768 px
+* xx = xs for x-small anything <768px
 
 ### Angular
 * One way binding from Code to DOM {{}}
