@@ -50,3 +50,44 @@
 * One way binding from Code to DOM {{}}
 * Event binding from DOM to Code ()
 * Two way binding (banana in a box), for ex, [(ngModel)]="name"
+* Angular follow this pattern for most of the items (component, services, pipes etc) 
+    * Create the class with export
+    * Define the metadata with a decorator
+    * Import what is required
+* Component = Template (views) + Class (Properties, Methods, typescript, code supporting view) + Metadata ( Decorator - extra data for angular)
+* Data Binding
+    * Interpolation
+        * From component to DOM
+        * ex: {{pageTitle}}
+    * Property Binding
+        * From component to DOM
+        * ex: <img [src]='products.imageUrl'>
+    * Event Binding
+        * From DOM to component
+        * ex: <button (click)='toggleImage()'>
+    * Two Way Binding
+        * Two way
+        * ex: <input [(ngModel)]='listFilter'/>
+* Strong Typing
+    * Every property has a type
+    * Every method has a return type
+    * Every method argument has a type
+* Style and Template URLs are relative to index.html file.
+* Component Lifecycle
+    * Managed by Angular
+    * stages: Create, Render, Create and Render Children, Process changes (data bind etc), Destroy
+    * events: 
+        * OnInit - component initialization, retrieve data
+        * OnChanges - perform action after change to input properties
+        * OnDestory - perform cleanup
+        * each of them implement an interface that component can implement.
+* Observables
+    * Is an array whose items arrive asynchronously over time
+    * It is a proposed feature for ES 2016.
+    * To use now, angular uses 3rd party reactive extensions (RxJS) library. Angular uses it internally for eventing also.
+* Difference between Promises and Observables
+    * Promise returns a single value, Observables work with multiple values over time.
+    * Promise is not cancellable, observable is.
+    * Observables suport map, filter, reduce and similar operators. Promise doesnt.
+    
+    
