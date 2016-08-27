@@ -6,6 +6,7 @@ Manages basic todo list.
 * AutoMapper
 * SQL
 * Angular 2 RC5
+* RxJS
 * Bootstrap
 * FontAwesome
 * Gulp, npm
