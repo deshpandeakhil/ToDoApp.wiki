@@ -85,9 +85,10 @@
     * Is an array whose items arrive asynchronously over time
     * It is a proposed feature for ES 2016.
     * To use now, angular uses 3rd party reactive extensions (RxJS) library. Angular uses it internally for eventing also.
-* Difference between Promises and Observables
-    * Promise returns a single value, Observables work with multiple values over time.
-    * Promise is not cancellable, observable is.
-    * Observables suport map, filter, reduce and similar operators. Promise doesnt.
+* HTTP
+    * Difference between Promises and Observables
+        * Promise returns a single value, Observables work with multiple values over time.
+        * Promise is not cancellable, observable is.
+        * Observables suport map, filter, reduce and similar operators. Promise doesnt.
     
     
