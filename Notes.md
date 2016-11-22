@@ -90,5 +90,7 @@
         * Promise returns a single value, Observables work with multiple values over time.
         * Promise is not cancellable, observable is.
         * Observables suport map, filter, reduce and similar operators. Promise doesnt.
+* Routing
+    * Router Guards - to call some code before navigating to that route
     
     
