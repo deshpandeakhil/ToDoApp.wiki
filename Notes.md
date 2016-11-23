@@ -92,5 +92,9 @@
         * Observables suport map, filter, reduce and similar operators. Promise doesnt.
 * Routing
     * Router Guards - to call some code before navigating to that route
+* Modules
+    * Help organize functionality
+    * Types - Domain: like ngModule, Routed: modules we would route to like ToDo, Service: message service, logger service etc (singletons via providers), Widget: calendar control, modal dialog (Shared but everyone gets their own instance)
+    * 
     
     
